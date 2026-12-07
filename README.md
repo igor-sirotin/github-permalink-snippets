@@ -68,8 +68,15 @@ npm install
 npm run compile
 ```
 
-Then open the repo in VS Code and press <kbd>F5</kbd>.
+Then open the repo in VS Code and press <kbd>F5</kbd>. `npm run package` builds the `.vsix`; `npm run icon` renders `images/icon.png` from `images/icon.svg`.
+
+Publishing a GitHub release whose tag matches `package.json` (`v<version>`) runs `.github/workflows/publish.yml`, which publishes to the VS Code Marketplace with Trusted Publishing (OIDC, no token).
+
+## Links
+
+- Project page: [igorsirotin.dev/projects/github-permalink-snippets](https://igorsirotin.dev/projects/github-permalink-snippets/)
+- Issues: [GitHub](https://github.com/igor-sirotin/github-permalink-snippets/issues)
 
 ## License
 
-MIT
+[MIT](LICENSE)

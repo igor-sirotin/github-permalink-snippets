@@ -2,13 +2,22 @@
   "name": "github-permalink-snippets",
   "displayName": "GitHub Permalink Snippets",
   "description": "Render GitHub permalinks as code snippets in Markdown preview, like GitHub does in comments and PRs.",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "publisher": "igor-sirotin",
   "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#0a0a0a",
+    "theme": "dark"
+  },
   "repository": {
     "type": "git",
-    "url": "https://github.com/igor-sirotin/github-permalink-snippets"
+    "url": "https://github.com/igor-sirotin/github-permalink-snippets.git"
   },
+  "bugs": {
+    "url": "https://github.com/igor-sirotin/github-permalink-snippets/issues"
+  },
+  "homepage": "https://igorsirotin.dev/projects/github-permalink-snippets/",
   "engines": {
     "vscode": "^1.80.0"
   },
@@ -70,12 +79,16 @@
   "scripts": {
     "compile": "tsc -p .",
     "watch": "tsc -p . -w",
-    "vscode:prepublish": "npm run compile"
+    "vscode:prepublish": "npm run compile",
+    "package": "vsce package",
+    "icon": "node scripts/make-icon.mjs"
   },
   "devDependencies": {
     "@types/markdown-it": "^13.0.7",
-    "@types/node": "^18.19.0",
+    "@types/node": "^22.20.7",
     "@types/vscode": "^1.80.0",
+    "@vscode/vsce": "^4.1.1",
+    "sharp": "^0.35.6",
     "typescript": "^5.4.0"
   },
   "dependencies": {
