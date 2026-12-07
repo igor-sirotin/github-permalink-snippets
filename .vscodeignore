@@ -6,3 +6,10 @@ tsconfig.json
 **/*.map
 **/.eslintrc.json
 sample.md
+scripts/**
+images/icon.svg
+docs/**
+.github/**
+# sharp (devDependency, icon rendering) native optional packages
+node_modules/@img/**
+node_modules/@emnapi/**

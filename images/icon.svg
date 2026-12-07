@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Igor Sirotin Design System: grayscale only, inverted tile, no gradients or shadows. -->
+  <rect width="128" height="128" rx="28" fill="#0a0a0a"/>
+  <!-- A snippet card: header hairline, line-number gutter, code lines. -->
+  <rect x="24" y="28" width="80" height="72" rx="8" fill="none" stroke="#fafafa" stroke-width="6"/>
+  <path d="M24 48h80" stroke="#fafafa" stroke-width="6"/>
+  <g stroke-width="6" stroke-linecap="round">
+    <path d="M36 62h4M36 74h4M36 86h4" stroke="#737373"/>
+    <path d="M52 62h28M52 74h40M52 86h20" stroke="#fafafa"/>
+  </g>
+</svg>
