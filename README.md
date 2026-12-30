@@ -2,7 +2,7 @@
 
 Render GitHub permalinks as real code snippets in the VS Code Markdown preview.
 
-<img src="docs/preview.png">
+![A Markdown file with GitHub permalinks on the left, the same links as code snippets in the preview on the right](docs/preview.png)
 
 > [!NOTE]
 > Sign in with GitHub before using the extension: \
@@ -10,7 +10,8 @@ Render GitHub permalinks as real code snippets in the VS Code Markdown preview.
 
 ## Quick start
 
-1. Install the extension.
+1. Install the extension from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=igor-sirotin.github-permalink-snippets), or run
+   `code --install-extension igor-sirotin.github-permalink-snippets`.
 2. Run **GitHub Permalink Snippets: Sign In with GitHub**.
 3. Open any Markdown file.
 4. Paste a GitHub permalink on its own line.
