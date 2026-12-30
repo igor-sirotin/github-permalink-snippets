@@ -81,3 +81,5 @@ Publishing a GitHub release whose tag matches `package.json` (`v<version>`) runs
 ## License
 
 [MIT](LICENSE)
+
+Not affiliated with, endorsed by or connected to GitHub. GitHub is a trademark of GitHub, Inc.
